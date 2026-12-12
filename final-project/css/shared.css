@@ -122,6 +122,92 @@ a:focus-visible {
     outline-offset: 2px;
 }
 
+
+.footer {
+    margin-top: 48px;
+    padding: 40px 0 96px;
+    background-color: #172B44;
+    color: white;
+}
+
+.columns {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 32px;
+}
+
+.footer h2 {
+    font-size: 28px;
+    line-height: 1.4;
+}
+
+.footer p {
+    color: #CBD5E1;
+    font-size: 13px;
+}
+
+.footer p + p {
+    margin-top: 12px;
+}
+
+.links {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+.links h3 {
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 4px;
+}
+
+.links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.links a:hover {
+    text-decoration: underline;
+}
+
+.bottom {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 32px;
+    padding-top: 24px;
+    border-top: 1px solid #415268;
+    color: #CBD5E1;
+    font-size: 12px;
+}
+
+.help {
+    position: fixed;
+    bottom: 20px;
+    inset-inline-end: 20px;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background-color: #0F766E;
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.help:hover {
+    background-color: #115E59;
+    color: white;
+}
+
 @media (max-width: 1023px) {
     .header-inner {
         gap: 16px;
@@ -137,6 +223,19 @@ a:focus-visible {
 }
 
 @media (max-width: 639px) {
+    .footer {
+        margin-top: 32px;
+    }
+
+    .columns {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .footer h2 {
+        font-size: 24px;
+    }
+
     .header-inner {
         flex-direction: column;
         align-items: flex-start;
