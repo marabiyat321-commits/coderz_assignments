@@ -1,0 +1,317 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ass2</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <h2>أكاديمية الويب</h2>
+            <p>لوحة الطالب</p>
+        </div>
+
+        <input class="search" type="search"
+               placeholder="ابحث عن درس أو دورة"
+               aria-label="البحث">
+
+        <div class="student">
+            <div class="avatar">س</div>
+            <div>
+                <h4>سارة أحمد</h4>
+                <p>مسار تطوير الويب</p>
+            </div>
+        </div>
+    </header>
+
+    <div class="dashboard">
+
+        <aside class="menu">
+            <h3>القائمة</h3>
+
+            <nav>
+                <a class="active" href="#welcome">نظرة عامة</a>
+                <a href="#stats">إحصاءاتي</a>
+
+                <a href="#courses">
+                    <p>دوراتي</p>
+                    <p class="count">٥</p>
+                </a>
+
+                <a href="#upcoming">
+                    <p>المواعيد</p>
+                    <p class="count">٣</p>
+                </a>
+            </nav>
+        </aside>
+
+        <main>
+
+            <section class="welcome" id="welcome">
+                <div>
+                    <h4>الأسبوع الثالث في مسار تطوير الويب</h4>
+                    <h1>أهلاً سارة، تابعي من حيث توقفتِ</h1>
+                    <p>
+                        أنهيتِ ٤٠٪ من دورة Flexbox، وتبقت ٤ دروس
+                        قبل أن تنتقلي إلى مشروعك.
+                    </p>
+                </div>
+
+                <a href="#courses">تابعي التعلّم</a>
+            </section>
+
+            <section class="stats" id="stats">
+
+                <div class="stat">
+                    <p>دروس مكتملة</p>
+                    <h2>٢٤</h2>
+                    <p>٤ دروس هذا الأسبوع</p>
+                </div>
+
+                <div class="stat">
+                    <p>ساعات التعلّم</p>
+                    <h2>١٨</h2>
+                    <p>خلال هذا الشهر</p>
+                </div>
+
+                <div class="stat">
+                    <p>أيام متتالية</p>
+                    <h2>٧</h2>
+                    <p>أطول سلسلة لك</p>
+                </div>
+
+                <div class="stat">
+                    <p>متوسط الاختبارات</p>
+                    <h2>٨٥٪</h2>
+                    <p>من آخر ٣ اختبارات</p>
+                </div>
+
+            </section>
+
+            <section id="courses">
+
+                <div class="line heading">
+                    <h2>دوراتي</h2>
+                    <p>٥ دورات مسجلة</p>
+                </div>
+
+                <div class="courses">
+
+                    <article class="card featured">
+
+                        <div class="line top">
+                            <p>مشروع</p>
+                            <p>المهمة ٢ من ٣</p>
+                        </div>
+
+                        <h3>مشروع الصفحة الشخصية</h3>
+
+                        <p>
+                            اجمعي ما تعلمته في صفحة واحدة تعرض
+                            نبذة عنك، وبطاقات لأعمالك، وروابط تواصل
+                            تعمل على كل الشاشات.
+                        </p>
+
+                        <div class="steps">
+
+                            <div>
+                                <p>✓</p>
+                                <p>تخطيط أقسام الصفحة على الورق</p>
+                            </div>
+
+                            <div>
+                                <p>✓</p>
+                                <p>بناء الهيكل باستخدام HTML</p>
+                            </div>
+
+                            <div>
+                                <p>٣</p>
+                                <p>
+                                    التنسيق والتجاوب باستخدام
+                                    Flexbox وGrid
+                                </p>
+                            </div>
+
+                        </div>
+
+                        <div class="progress">
+                            <div style="width: 67%"></div>
+                        </div>
+
+                        <div class="line details">
+                            <p>مرحلتان من ٣</p>
+                            <p>٦٧٪</p>
+                        </div>
+
+                        <a href="#practice">متابعة المشروع</a>
+
+                    </article>
+
+                    <article class="card">
+
+                        <div class="line top">
+                            <p>HTML</p>
+                            <p>مكتملة</p>
+                        </div>
+
+                        <h3>بناء صفحات الويب</h3>
+
+                        <p>
+                            العناوين والفقرات والروابط والصور
+                            والنماذج.
+                        </p>
+
+                        <div class="progress">
+                            <div style="width: 100%"></div>
+                        </div>
+
+                        <div class="line details">
+                            <p>٨ من ٨ دروس</p>
+                            <p>١٠٠٪</p>
+                        </div>
+
+                    </article>
+
+                    <article class="card">
+
+                        <div class="line top">
+                            <p>CSS</p>
+                            <p>قيد التعلّم</p>
+                        </div>
+
+                        <h3>تنسيق الصفحة</h3>
+
+                        <p>
+                            الألوان والخطوط والمسافات ونموذج
+                            الصندوق.
+                        </p>
+
+                        <div class="progress">
+                            <div style="width: 80%"></div>
+                        </div>
+
+                        <div class="line details">
+                            <p>٨ من ١٠ دروس</p>
+                            <p>٨٠٪</p>
+                        </div>
+
+                    </article>
+
+                    <article class="card">
+
+                        <div class="line top">
+                            <p>Flex</p>
+                            <p>قيد التعلّم</p>
+                        </div>
+
+                        <h3>ترتيب العناصر</h3>
+
+                        <p>
+                            المحاذاة والتوزيع والالتفاف داخل
+                            صف أو عمود.
+                        </p>
+
+                        <div class="progress">
+                            <div style="width: 60%"></div>
+                        </div>
+
+                        <div class="line details">
+                            <p>٦ من ١٠ دروس</p>
+                            <p>٦٠٪</p>
+                        </div>
+
+                    </article>
+
+                    <article class="card">
+
+                        <div class="line top">
+                            <p>Grid</p>
+                            <p>بدأت حديثاً</p>
+                        </div>
+
+                        <h3>الصفوف والأعمدة</h3>
+
+                        <p>
+                            شبكات البطاقات والمناطق المسماة
+                            والتجاوب.
+                        </p>
+
+                        <div class="progress">
+                            <div style="width: 30%"></div>
+                        </div>
+
+                        <div class="line details">
+                            <p>٣ من ١٠ دروس</p>
+                            <p>٣٠٪</p>
+                        </div>
+
+                    </article>
+
+                    <article class="add" id="practice">
+                        <p>+</p>
+                        <h3>أضيفي دورة جديدة</h3>
+                        <p>اختاري JavaScript أو Git كخطوتك التالية.</p>
+                    </article>
+
+                </div>
+
+            </section>
+
+        </main>
+
+        <aside class="upcoming" id="upcoming">
+
+            <h3>المواعيد القادمة</h3>
+
+            <div class="event">
+                <div class="date">
+                    <h4>١٢</h4>
+                    <p>ديسمبر</p>
+                </div>
+
+                <div>
+                    <h4>تسليم تطبيق Grid</h4>
+                    <p>الأحد، ١١:٥٩ مساءً</p>
+                </div>
+            </div>
+
+            <div class="event">
+                <div class="date">
+                    <h4>١٥</h4>
+                    <p>ديسمبر</p>
+                </div>
+
+                <div>
+                    <h4>اختبار Flexbox القصير</h4>
+                    <p>الثلاثاء، ٦ مساءً</p>
+                </div>
+            </div>
+
+            <div class="event">
+                <div class="date">
+                    <h4>١٧</h4>
+                    <p>ديسمبر</p>
+                </div>
+
+                <div>
+                    <h4>مراجعة المشروع مع المدرب</h4>
+                    <p>الخميس، ٥ مساءً</p>
+                </div>
+            </div>
+
+        </aside>
+
+    </div>
+
+    <footer class="line">
+        <p>أكاديمية الويب — لوحة الطالب</p>
+        <p>متابعة يومية لتطوير مهاراتك</p>
+    </footer>
+
+</body>
+</html>
