@@ -1,0 +1,46 @@
+Error 1
+The badges appeared outside the cards because the cards used position: static
+I changed it to position: relative and the badges appeared inside the cards
+
+Error 2
+The badges did not change sides when switching direction because right: 12px was used
+I replaced it with inset-inline-end: 12px and tested RTL and LTR
+
+Error 3
+The introduction note did not move because position: static was used
+I changed it to position: relative so top: 8px works
+
+Error 4
+The normal notification covered the important notification because its z-index was higher
+I changed the important notification to z-index: 2 and the normal notification to z-index: 1
+
+Error 5
+The booking requests were not scrollable because overflow: hidden was used
+I changed it to overflow-y: auto and increased the height to 280px
+All eight requests became accessible
+
+Error 6
+The requests heading did not stay visible because top: 0 was missing
+I added top: 0 and the sticky heading worked while scrolling
+
+Error 7
+The events caused horizontal page overflow because overflow-x: visible was used
+I changed it to overflow-x: auto so scrolling happens inside the events section
+
+Error 8
+The help button disappeared while scrolling because position: absolute was used
+I changed it to position: fixed and the button remained visible
+
+Error 9
+The mobile layout was broken because styles.css overrode the correct responsive rules in base.css
+I removed the incorrect rules and the cards appeared below each other on mobile
+
+Testing
+
+I tested the page at 1200px, 800px, 390px and 320px
+
+I tested RTL and LTR and longer text
+
+I checked the scrolling, sticky heading, fixed button and notification order
+
+I only modified styles.css and kept index.html and base.css unchanged
