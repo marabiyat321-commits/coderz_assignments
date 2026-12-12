@@ -1,0 +1,13 @@
+I tested the page at 1200px, 390px and 320px
+
+I used position: sticky to keep the schedule title visible while scrolling inside the schedule box
+
+I used overflow-y: auto to scroll through all eight sessions
+
+I used overflow-x: auto to scroll through the partners without extending the page width
+
+I used position: fixed to keep the help button visible while scrolling the page
+
+The difference is that sticky stays within its container while fixed stays in the same position in the browser window
+
+I checked that the last session and the last partner are accessible on all screen sizes
