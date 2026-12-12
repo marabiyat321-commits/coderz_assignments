@@ -1,0 +1,507 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    direction: rtl;
+    width: 92%;
+    max-width: 1180px;
+    margin: auto;
+    font-family: Tahoma, Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    background-color: #F4F6F8;
+    color: #193344;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #FFFFFF;
+    padding: 20px;
+    gap: 20px;
+}
+
+.logo > h2 {
+    color: #125E60;
+    font-size: 20px;
+}
+
+.logo > p {
+    color: #526775;
+    font-size: 15px;
+}
+
+.search {
+    flex: 1;
+    max-width: 380px;
+    min-width: 0;
+    padding: 10px 15px;
+    border: 1px solid #DCE4E9;
+    border-radius: 20px;
+    background-color: #F0F3F6;
+    font-family: inherit;
+    color: #405766;
+}
+
+.student {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.student p {
+    color: #526775;
+    font-size: 15px;
+}
+
+.avatar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background-color: #125E60;
+    color: #FFFFFF;
+}
+
+.dashboard {
+    display: grid;
+    grid-template-columns: 240px 1fr;
+    grid-template-areas:
+        "menu main"
+        "upcoming main";
+    gap: 24px;
+    align-items: start;
+    grid-template-rows: auto 1fr;
+    padding: 25px 0;
+}
+
+.menu {
+    grid-area: menu;
+}
+
+main {
+    grid-area: main;
+    min-width: 0;
+}
+
+.upcoming {
+    grid-area: upcoming;
+}
+
+.menu,
+.upcoming,
+.stat,
+.card {
+    background-color: #FFFFFF;
+    border: 1px solid #DCE4E9;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.menu > h3,
+.upcoming > h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.menu > nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.menu a {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.menu .active {
+    background-color: #E5F3F0;
+    border: 1px solid #C4E2DD;
+    color: #125E60;
+    font-weight: bold;
+}
+
+.count {
+    background-color: #F0F3F6;
+    color: #405766;
+    padding: 0 10px;
+    border-radius: 15px;
+    font-size: 15px;
+}
+
+.welcome {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    background-color: #E5F3F0;
+    border: 1px solid #C4E2DD;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+.welcome > div {
+    flex: 1;
+    min-width: min(100%, 300px);
+}
+
+.welcome h4 {
+    color: #125E60;
+    font-size: 15px;
+}
+
+.welcome h1 {
+    font-size: 25px;
+    margin-bottom: 5px;
+}
+
+.welcome p {
+    color: #405E69;
+}
+
+.welcome > a {
+    background-color: #125E60;
+    color: #FFFFFF;
+    padding: 10px 20px;
+    border-radius: 25px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 16px;
+    margin-bottom: 25px;
+}
+
+.stat > p:first-child {
+    color: #526775;
+    font-size: 15px;
+}
+
+.stat > h2 {
+    font-size: 30px;
+}
+
+.stat > p:last-child {
+    color: #125E60;
+    font-size: 15px;
+}
+
+.line {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.heading {
+    margin-bottom: 20px;
+}
+
+.heading > p {
+    color: #526775;
+    font-size: 15px;
+}
+
+.courses {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.top {
+    margin-bottom: 15px;
+}
+
+.top > p:first-child {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    height: 40px;
+    background-color: #E5F3F0;
+    color: #125E60;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.top > p:last-child {
+    background-color: #F0F3F6;
+    color: #405766;
+    padding: 5px 10px;
+    border-radius: 15px;
+    font-size: 15px;
+}
+
+.card > h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.card > p {
+    color: #526775;
+    margin-bottom: 20px;
+}
+
+.progress {
+    height: 8px;
+    background-color: #E3E9EE;
+    border-radius: 10px;
+    margin-top: auto;
+    overflow: hidden;
+}
+
+.progress > div {
+    height: 100%;
+    background-color: #125E60;
+    border-radius: 10px;
+}
+
+.details {
+    margin-top: 10px;
+    font-size: 15px;
+    color: #526775;
+}
+
+.featured {
+    grid-column: span 2;
+    grid-row: span 2;
+    background-color: #193D50;
+    color: #FFFFFF;
+}
+
+.featured > p {
+    color: #DCE9EF;
+}
+
+.featured .top > p:first-child,
+.featured .top > p:last-child {
+    background-color: #405E69;
+    color: #FFFFFF;
+    width: auto;
+    height: auto;
+    padding: 5px 10px;
+}
+
+.steps {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.steps > div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.steps > div > p:first-child {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 25px;
+    height: 25px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background-color: #E5F3F0;
+    color: #125E60;
+}
+
+.steps > div:last-child > p:first-child {
+    background-color: #405E69;
+    color: #FFFFFF;
+}
+
+.featured .progress {
+    background-color: #405E69;
+}
+
+.featured .progress > div {
+    background-color: #FFFFFF;
+}
+
+.featured .details {
+    color: #DCE9EF;
+}
+
+.featured > a {
+    align-self: flex-start;
+    background-color: #FFFFFF;
+    color: #193D50;
+    padding: 10px 20px;
+    border-radius: 25px;
+    margin-top: 15px;
+}
+
+.add {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border: 2px dashed #B8C7CF;
+    border-radius: 12px;
+    padding: 20px;
+    gap: 10px;
+}
+
+.add > p:first-child {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    background-color: #FFFFFF;
+    color: #125E60;
+    border-radius: 50%;
+    font-size: 25px;
+}
+
+.add > h3 {
+    font-size: 20px;
+}
+
+.add > p:last-child {
+    color: #526775;
+    font-size: 15px;
+}
+
+.event {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 0;
+    border-bottom: 1px solid #E3E9EE;
+}
+
+.event:last-child {
+    border-bottom: 0;
+}
+
+.date {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 52px;
+    height: 56px;
+    flex-shrink: 0;
+    border-radius: 10px;
+    background-color: #FDF1E3;
+    color: #8A4B0F;
+}
+
+.date > p {
+    font-size: 10px;
+}
+
+.event > div:last-child > p {
+    color: #526775;
+    font-size: 15px;
+}
+
+footer {
+    padding: 20px 0;
+    color: #526775;
+    font-size: 15px;
+}
+
+@media (max-width: 1000px) {
+    .dashboard {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:
+            "menu upcoming"
+            "main main";
+        grid-template-rows: auto auto;
+    }
+
+    .courses {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .featured,
+    .add {
+        grid-column: 1 / -1;
+        grid-row: auto;
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-wrap: wrap;
+        padding: 10px;
+        gap: 10px;
+    }
+
+    .logo {
+        order: 1;
+    }
+
+    .logo > h2 {
+        font-size: 15px;
+    }
+
+    .student {
+        order: 2;
+    }
+
+    .student p {
+        font-size: 10px;
+    }
+
+    .search {
+        order: 3;
+        flex-basis: 100%;
+        max-width: 100%;
+    }
+
+    .dashboard {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "menu"
+            "main"
+            "upcoming";
+        grid-template-rows: auto;
+    }
+
+    .menu > nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .courses {
+        grid-template-columns: 1fr;
+    }
+
+    .welcome h1 {
+        font-size: 20px;
+    }
+}
