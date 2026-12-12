@@ -1,0 +1,13 @@
+I used position: absolute to place the badges in the corners without affecting other elements
+
+I used inset-inline-end to make the badges change sides when switching between RTL and LTR
+
+I used position: relative and top: -14px to move the middle card up without losing its original space
+
+I used height: 116px and overflow-y: auto to allow scrolling inside the description
+
+I used overflow-wrap: break-word to prevent long words from going outside the cards
+
+I used @media to make the cards appear below each other on smaller screens
+
+I tested the page at 1200px, 390px and 320px to check the responsive layout
