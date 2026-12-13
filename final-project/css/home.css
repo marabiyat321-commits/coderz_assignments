@@ -129,7 +129,42 @@
     color: #172B44;
 }
 
+.skills {
+    display: grid;
+    grid-template-columns: repeat(3, 180px);
+    grid-template-rows: repeat(2, 64px);
+    gap: 24px;
+    min-height: 280px;
+    justify-content: center;
+    align-content: center;
+    justify-items: center;
+    align-items: center;
+}
+
+.skills span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 140px;
+    height: 44px;
+    background-color: #E1F3EF;
+    color: #0F766E;
+    font-weight: bold;
+    border-radius: 8px;
+}
+
+.skills .tools {
+    justify-self: start;
+    align-self: end;
+    background-color: #172B44;
+    color: white;
+}
+
 @media (max-width: 1023px) {
+    .skills {
+        grid-template-columns: repeat(3, 160px);
+    }
+
     .hero {
         grid-template-columns: 1fr;
         gap: 32px;
@@ -146,6 +181,17 @@
 }
 
 @media (max-width: 639px) {
+    .skills {
+        grid-template-columns: repeat(2, 120px);
+        grid-template-rows: repeat(3, 64px);
+        gap: 12px;
+        padding: 16px;
+    }
+
+    .skills span {
+        width: 108px;
+    }
+
     .hero {
         padding-block: 32px;
     }

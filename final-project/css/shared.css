@@ -176,6 +176,128 @@ a:focus-visible {
 }
 
 
+.title {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.title span {
+    font-size: 13px;
+    font-weight: bold;
+    color: #0F766E;
+    letter-spacing: 0.2px;
+}
+
+.title h2 {
+    font-size: 28px;
+    line-height: 1.4;
+}
+
+.title p {
+    margin-top: 8px;
+    color: #526477;
+}
+
+.title a {
+    text-decoration: none;
+}
+
+.title a:hover {
+    text-decoration: underline;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.card {
+    padding: 24px;
+    background-color: white;
+    border: 1px solid #D7E0EA;
+    border-radius: 16px;
+}
+
+.course {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.course:hover {
+    border-color: #0F766E;
+    box-shadow: 0 8px 24px rgba(23, 43, 68, 0.08);
+}
+
+.cover {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    min-height: 112px;
+    padding: 20px;
+    background-color: #E1F3EF;
+    border-radius: 10px;
+}
+
+.cover strong {
+    color: #0F766E;
+    font-size: 30px;
+}
+
+.cover .badge {
+    background-color: white;
+}
+
+.course h3 {
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+.course p {
+    font-size: 14px;
+    color: #526477;
+}
+
+.info {
+    display: flex;
+    justify-content: space-between;
+    margin-top: auto;
+    padding-top: 16px;
+    border-top: 1px solid #D7E0EA;
+    font-size: 13px;
+    color: #526477;
+}
+
+.banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 24px;
+    border-radius: 16px;
+    background-color: #E1F3EF;
+}
+
+.banner h2 {
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+.banner p {
+    margin-top: 6px;
+    font-size: 14px;
+}
+
+.banner .btn {
+    flex-shrink: 0;
+}
+
 .footer {
     margin-top: 48px;
     padding: 40px 0 96px;
@@ -262,6 +384,10 @@ a:focus-visible {
 }
 
 @media (max-width: 1023px) {
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
     .header-inner {
         gap: 16px;
     }
@@ -276,6 +402,36 @@ a:focus-visible {
 }
 
 @media (max-width: 639px) {
+    .title, .banner {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .title h2 {
+        font-size: 24px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    .course h3, .banner h2 {
+        font-size: 18px;
+    }
+
+    .cover {
+        min-height: 96px;
+    }
+
+    .cover strong {
+        font-size: 26px;
+    }
+
     .buttons {
         gap: 8px;
     }
