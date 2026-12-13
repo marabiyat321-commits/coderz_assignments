@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>مدار | برنامج اللقاءات</title>
     <link rel="stylesheet" href="css/shared.css">
+    <link rel="stylesheet" href="css/schedule.css">
 </head>
 <body>
     <header class="site-header">
@@ -28,7 +29,174 @@
     </header>
 
     <main class="container">
-        <h1>خطّة أسبوعك، أمامك</h1>
+        <div class="page-top">
+            <span>برنامج اللقاءات</span>
+            <h1>خطّة أسبوعك، أمامك</h1>
+            <p>تصفّح اللقاءات، واقرأ تفاصيل المسار قبل اختيار خطوتك التالية.</p>
+        </div>
+
+        <div class="week">
+            <section class="agenda" id="week-1" tabindex="0" aria-labelledby="meetings">
+                <div class="bar">
+                    <h2 id="meetings">اللقاءات القادمة</h2>
+                    <span class="badge">6 لقاءات</span>
+                </div>
+
+                <article class="meeting">
+                    <div class="day">
+                        <strong>السبت</strong>
+                        <time dir="ltr">10:00</time>
+                    </div>
+                    <div>
+                        <span class="badge">بداية المسار</span>
+                        <h3>التعريف وخطتك الأولى</h3>
+                        <p>مدخل إلى أدوات العمل وتنظيم الملفات.</p>
+                        <a href="course.html">تفاصيل المسار ←</a>
+                    </div>
+                </article>
+
+                <article class="meeting">
+                    <div class="day">
+                        <strong>الاثنين</strong>
+                        <time dir="ltr">18:00</time>
+                    </div>
+                    <div>
+                        <span class="badge">تطبيق</span>
+                        <h3>هيكل الصفحة</h3>
+                        <p>كتابة عناصر HTML وربط المحتوى.</p>
+                        <a href="course.html">تفاصيل المسار ←</a>
+                    </div>
+                </article>
+
+                <article class="meeting">
+                    <div class="day">
+                        <strong>الأربعاء</strong>
+                        <time dir="ltr">18:00</time>
+                    </div>
+                    <div>
+                        <span class="badge">تطبيق</span>
+                        <h3>الألوان والمسافات</h3>
+                        <p>تجربة تنسيقات النصوص وBox Model.</p>
+                        <a href="course.html">تفاصيل المسار ←</a>
+                    </div>
+                </article>
+
+                <article class="meeting">
+                    <div class="day">
+                        <strong>السبت</strong>
+                        <time dir="ltr">10:00</time>
+                    </div>
+                    <div>
+                        <span class="badge">ورشة</span>
+                        <h3>تخطيطات مرنة</h3>
+                        <p>ترتيب البطاقات والمحاذاة باستخدام Grid.</p>
+                        <a href="course.html">تفاصيل المسار ←</a>
+                    </div>
+                </article>
+
+                <article class="meeting">
+                    <div class="day">
+                        <strong>الاثنين</strong>
+                        <time dir="ltr">18:00</time>
+                    </div>
+                    <div>
+                        <span class="badge">تطبيق</span>
+                        <h3>التموضع والتمرير</h3>
+                        <p>اختبار الشارات والمحتوى الطويل.</p>
+                        <a href="course.html">تفاصيل المسار ←</a>
+                    </div>
+                </article>
+
+                <article class="meeting">
+                    <div class="day">
+                        <strong>الأربعاء</strong>
+                        <time dir="ltr">18:00</time>
+                    </div>
+                    <div>
+                        <span class="badge">مراجعة</span>
+                        <h3>مراجعة المشروع</h3>
+                        <p>تجربة الصفحات ومشاركة الملاحظات.</p>
+                        <a href="course.html">تفاصيل المسار ←</a>
+                    </div>
+                </article>
+            </section>
+
+            <aside class="card reminder">
+                <strong>تذكير بسيط</strong>
+                <h2>وقت للتجربة</h2>
+                <p>خصّص وقتًا للتطبيق بعد كل لقاء، واكتب الأسئلة التي تريد مناقشتها.</p>
+                <a class="btn btn-primary" href="assets/guide.pdf" download>حمّل دليل التحضير</a>
+                <a class="ask" href="contact.html">عندك سؤال؟ تواصل معنا</a>
+            </aside>
+        </div>
+
+        <section class="section">
+            <div class="title">
+                <div>
+                    <h2 id="week-title">الأسبوع في نظرة</h2>
+                    <p>مرّر داخل الجدول إذا كانت الشاشة ضيقة.</p>
+                </div>
+            </div>
+            <div class="table" tabindex="0" role="region" aria-labelledby="week-title">
+                <table>
+                    <caption>ملخص مواعيد المسار</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">اليوم</th>
+                            <th scope="col">الوقت</th>
+                            <th scope="col">اللقاء</th>
+                            <th scope="col">طريقة العمل</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>السبت</td>
+                            <td dir="ltr">10:00</td>
+                            <td>التعريف وخطتك الأولى</td>
+                            <td>بداية المسار</td>
+                        </tr>
+                        <tr>
+                            <td>الاثنين</td>
+                            <td dir="ltr">18:00</td>
+                            <td>هيكل الصفحة</td>
+                            <td>تطبيق</td>
+                        </tr>
+                        <tr>
+                            <td>الأربعاء</td>
+                            <td dir="ltr">18:00</td>
+                            <td>الألوان والمسافات</td>
+                            <td>تطبيق</td>
+                        </tr>
+                        <tr>
+                            <td>السبت</td>
+                            <td dir="ltr">10:00</td>
+                            <td>تخطيطات مرنة</td>
+                            <td>ورشة</td>
+                        </tr>
+                        <tr>
+                            <td>الاثنين</td>
+                            <td dir="ltr">18:00</td>
+                            <td>التموضع والتمرير</td>
+                            <td>تطبيق</td>
+                        </tr>
+                        <tr>
+                            <td>الأربعاء</td>
+                            <td dir="ltr">18:00</td>
+                            <td>مراجعة المشروع</td>
+                            <td>مراجعة</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="banner">
+            <div>
+                <h2>الموعد بداية، والتطبيق يكملها</h2>
+                <p>راجع خطة التعلّم وجهّز ملاحظاتك قبل اللقاء.</p>
+            </div>
+            <a class="btn btn-secondary" href="course.html#syllabus">خطة الدورة</a>
+        </section>
     </main>
 
     <footer class="footer">
