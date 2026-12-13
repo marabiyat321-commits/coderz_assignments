@@ -1,0 +1,49 @@
+.jump {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 32px;
+}
+
+.jump a {
+    background-color: white;
+    border: 1px solid #D7E0EA;
+    border-radius: 999px;
+    padding: 8px 18px;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.jump a:hover {
+    background-color: #E1F3EF;
+    border-color: #0F766E;
+}
+
+#foundations, #practice {
+    scroll-margin-top: 24px;
+}
+
+.group {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 15px;
+    margin-bottom: 24px;
+}
+
+.group h2 {
+    font-size: 28px;
+    line-height: 1.4;
+}
+
+.group span {
+    color: #526477;
+    font-size: 15px;
+    flex-shrink: 0;
+}
+
+@media (max-width: 639px) {
+    .group h2 {
+        font-size: 24px;
+    }
+}
